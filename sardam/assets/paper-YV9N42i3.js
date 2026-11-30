@@ -167,7 +167,8 @@ var e=`/* The exam paper itself. The editor, print and the PDF export all use th
 }
 .dir-rtl .q-meta { float: left; margin-left: 0; margin-right: 14pt; }
 
-.q-title { font-weight: bold; margin: 0 0 4pt; }
+/* .pbody .q-title outranks the general .pbody p margin. */
+.pbody .q-title { font-weight: bold; margin: 0 0 var(--title-space, 4pt); }
 .q-content > :not(.q-title) { margin-inline-start: 0.22in; }
 
 .pbody ol, .pbody ul { margin: 2pt 0 3pt; padding-inline-start: 1.7em; }

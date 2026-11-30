@@ -1,4 +1,4 @@
-import{S as e,c as t,d as n,l as r,n as i,s as a,u as o,v as s}from"./index-P8gzhjNQ.js";var c=`sardam-exam-studio`;function l(l,{css:u=``,fontCss:d=``,logoSrc:f=``,mathml:p=null}={}){let m=t(l.settings),h=s[l.settings.pageSize]||s.letter,g=r(l,{math:p||(e=>`<code>${a(e)}</code>`)}),_=JSON.stringify(l).replace(/</g,`\\u003c`);return`<!doctype html>
+import{S as e,c as t,d as n,l as r,n as i,s as a,u as o,v as s}from"./index-y9_ZDLqu.js";var c=`sardam-exam-studio`;function l(l,{css:u=``,fontCss:d=``,logoSrc:f=``,mathml:p=null}={}){let m=t(l.settings),h=s[l.settings.pageSize]||s.letter,g=r(l,{math:p||(e=>`<code>${a(e)}</code>`)}),_=JSON.stringify(l).replace(/</g,`\\u003c`);return`<!doctype html>
 <html lang="${l.settings.lang}">
 <head>
 <meta charset="utf-8">
