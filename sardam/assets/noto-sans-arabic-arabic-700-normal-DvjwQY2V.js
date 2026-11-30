@@ -1,0 +1,1 @@
+var e=`/sardam/assets/noto-sans-arabic-arabic-700-normal-3CqrwsiZ.woff2`;export{e as default};
