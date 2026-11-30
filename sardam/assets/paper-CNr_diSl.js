@@ -80,25 +80,35 @@ var e=`/* The exam paper itself. The editor, print and the PDF export all use th
 }
 .ph-circle > span { display: block; transform: translateY(2%); min-width: 0.5em; text-align: center; }
 
-.ph-left, .ph-right { white-space: nowrap; }
-.ph-left { white-space: pre; }
-.ph-right { text-align: center; line-height: 1.55; padding-inline-end: 4pt; }
+/* Lines stay on one line while there is room and wrap (never get cut) when there isn't. */
+.ph-left { white-space: pre-line; }
+.ph-right { text-align: center; line-height: 1.55; padding-inline-end: 4pt; overflow-wrap: anywhere; }
 
+/* Each box starts as wide as its label and value and shares the spare room (Subject most), so a
+   long subject such as "Web Programming" gets the space it needs and wraps rather than being cut. */
 .ph-fields {
-  display: grid;
-  grid-template-columns: 1.35fr 0.8fr 1.2fr 1.5fr;
+  display: flex;
   gap: 9pt;
   margin-top: 7pt;
 }
 
 .ph-field {
   display: flex;
+  align-items: stretch;
   border: 1px solid #000;
-  min-width: 0;
+  /* min-width stays auto: no box gets narrower than its label and its longest word. */
+  flex: 1.35 4 auto; /* Subject: gives way first when the line is full */
 }
+.ph-field:nth-child(2) { flex: 0.8 1 auto; }
+.ph-field:nth-child(3) { flex: 1.2 1 auto; }
+.ph-field:nth-child(4) { flex: 1.5 1 auto; }
+/* Stage, date and time are short: they stay on one line and the subject makes room. */
+.ph-field:not(:first-child) .val { white-space: nowrap; }
 
 .ph-field .lbl,
 .ph-name .lbl {
+  display: flex;
+  align-items: center;
   background: #d9d9d9;
   border-right: 1px solid #000;
   padding: 2pt 6pt;
@@ -107,12 +117,11 @@ var e=`/* The exam paper itself. The editor, print and the PDF export all use th
 
 .ph-field .val {
   flex: 1;
+  align-self: center;
   padding: 2pt 6pt;
   text-align: center;
   min-width: 2.2em;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: break-word;
   unicode-bidi: plaintext;
 }
 
