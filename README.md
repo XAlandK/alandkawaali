@@ -1,6 +1,6 @@
 # alandkawaali
 
-Portfolio site for Aland Kawa Ali: Qurany Piroz, Pirsa, CêIT, Successful Scientists, Gospel of Barnabas, Zewyar, Zriwe, Arsman,
+Portfolio site for Aland Kawa Ali: Qurany Piroz, Pirsa, CêIT, Successful Scientists, Sardam Exam Studio, Gospel of Barnabas, Zewyar, Zriwe, Arsman,
 Naser Subhani, the Fuel Cost Calculator and Rêga.
 
 Plain HTML, CSS and a little JavaScript, no build step. Central Kurdish is the default language; each page
@@ -17,6 +17,9 @@ fuel.js        the calculator and its route map, shared by the three calculator 
 scientists.html «زانا سەرکەوتووەکان», successful scientists in Kurdish, English and Arabic in one file (served at
                /scientists; ?lang=ckb|en|ar picks the language). Made outside this repository: copy in the
                --site=alandkawaali build, do not edit it here
+sardam/        Sardam Exam Studio, the exam-paper editor for Sardam Institute lecturers (served at /sardam;
+               ?lang=ckb|ar|en picks the language). Built in the SardamExamStudio repository with
+               `npm run build:alandkawaali`, which writes this folder: do not edit it here
 theme.js       the Dark/Light button in the header, shared by every page
 more.js        the smooth More/Less animation on the home pages
 styles.css     all styles: one column on phones and tablets, two columns from 960px wide;
