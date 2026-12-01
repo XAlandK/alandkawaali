@@ -44,16 +44,19 @@ var e=`/* The exam paper itself. The editor, print and the PDF export all use th
 
 .ph-top {
   display: grid;
-  grid-template-columns: auto auto auto auto;
+  /* One track per child, so the Ministry logo can sit beside the institute's own. */
+  grid-auto-flow: column;
+  grid-auto-columns: auto;
   justify-content: space-between;
   align-items: center;
-  column-gap: 6pt;
+  column-gap: 4pt;
   min-height: 0.95in;
 }
 
 .ph-left { white-space: pre-line; }
 
 .ph-logo { width: 0.95in; height: 0.95in; }
+.ph-logo2 { width: 1.2in; }
 .ph-logo:empty { width: 0; }
 .ph-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
@@ -80,8 +83,11 @@ var e=`/* The exam paper itself. The editor, print and the PDF export all use th
 }
 .ph-circle > span { display: block; transform: translateY(2%); min-width: 0.5em; text-align: center; }
 
-/* Lines stay on one line while there is room and wrap (never get cut) when there isn't. */
+/* Lines stay on one line while there is room and wrap (never get cut) when there isn't. The
+   institute lines and the exam lines are set smaller than the labels, as on the printed paper. */
 .ph-left { white-space: pre-line; }
+.ph-left,
+.ph-right { font-size: 12pt; }
 .ph-right { text-align: center; line-height: 1.55; padding-inline-end: 4pt; overflow-wrap: anywhere; }
 
 /* Each box starts as wide as its label and value and shares the spare room (Subject most), so a
