@@ -95,6 +95,13 @@ h1 { font-size: 1.25rem; font-weight: 600; }
 
 .intro { margin-top: 16px; }
 
+/* Degrees, teaching and early work, under the introduction. */
+.credentials {
+  margin: 12px 0 0;
+  padding-inline-start: 1.1em;
+}
+.credentials li + li { margin-top: 4px; }
+
 .section-label {
   margin-top: 48px;
   color: var(--muted);
@@ -464,6 +471,18 @@ input[type="range"] {
   .home main,
   .home .contact { grid-column: 2; }
   .home .section-label { margin-top: 0; }
+
+  /* With the list of degrees and work under the introduction, the column is taller than most
+     windows: pinned from the top, the end of the list could never be reached. So it scrolls with
+     the page until its end is in view, then stays put there, and the photo keeps its full size.
+     The minimum height keeps it pinned from the top, as before, on windows tall enough for all of it. */
+  .profile:has(.credentials) {
+    align-self: end;
+    top: auto;
+    bottom: var(--page-bottom);
+    max-height: none;
+    min-height: calc(100vh - var(--page-top) - var(--page-bottom));
+  }
 
   /* Calculator: the inputs and result on one side, the map filling the other. */
   .calc {
