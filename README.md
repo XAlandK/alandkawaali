@@ -1,6 +1,6 @@
 # alandkawaali
 
-Portfolio site for Aland Kawa Ali: Qurany Piroz, Pirsa, CêIT, Successful Scientists, Sardam Exam Studio, Gospel of Barnabas, Zewyar, Zriwe, Arsman,
+Portfolio site for Aland Kawa Ali: Qurany Piroz, Pirsa, CêIT, Successful Scientists, Sardam Exam Studio, Rêzimanî Kurdî, Gospel of Barnabas, Zewyar, Zriwe, Arsman,
 Naser Subhani, the Fuel Cost Calculator and Rêga.
 
 Plain HTML, CSS and a little JavaScript, no build step. Central Kurdish is the default language; each page
