@@ -192,6 +192,43 @@ details ul {
 }
 details li + li { margin-top: 4px; }
 
+/* Programs that belong to the project above them: Hesan and the Roadmap to CêIT, Dengejin to
+   Qurany Piroz. A label names the project, and a line down the side ties them to it. */
+.parts {
+  clear: both;
+  margin-top: 20px;
+  padding-inline-start: 16px;
+  border-inline-start: 2px solid var(--line);
+}
+.parts h4 {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.875em;
+  font-weight: 400;
+}
+.parts ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.parts li {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 12px;
+  scroll-margin-top: 16px;
+}
+.parts .icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+}
+.parts h5 {
+  margin: 0;
+  font-size: 1em;
+  font-weight: 600;
+}
+
 .contact { margin-top: 56px; }
 
 /* Fuel cost calculator */
@@ -408,6 +445,7 @@ input[type="range"] {
 @media (pointer: coarse) {
   .site-head a,
   .links a,
+  .parts a,
   summary,
   .link-button {
     padding-block: 10px;

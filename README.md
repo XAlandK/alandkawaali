@@ -1,6 +1,6 @@
 # alandkawaali
 
-Portfolio site for Aland Kawa Ali: Qurany Piroz, Pirsa, CêIT, Successful Scientists, Sardam Exam Studio, Rêzimanî Kurdî, Gospel of Barnabas, Zewyar, Zriwe, Arsman,
+Portfolio site for Aland Kawa Ali: Qurany Piroz (with Dengejin), Pirsa, CêIT (with Hesan and the Roadmap), Successful Scientists, Sardam Exam Studio, Rêzimanî Kurdî, Gospel of Barnabas, Zewyar, Zriwe, Arsman,
 Naser Subhani, the Fuel Cost Calculator and Rêga.
 
 Plain HTML, CSS and a little JavaScript, no build step. Central Kurdish is the default language; each page
@@ -60,3 +60,7 @@ added later under the project's **Settings → Domains**.
 Copy one `<article class="project">` block in `index.html`, change its `id` and its Kurdish text and links
 (Kurdish digits, e.g. ٢٠٢٦), and add a square icon to `images/`. Then do the same in `ar.html` with the Arabic
 text (also Eastern Arabic digits) and in `en.html` with the English text, keeping the same `id`.
+
+A program that belongs to another project gets no card of its own. It goes inside that project's card, in a
+`<section class="parts">` after the More/Less list, as Hesan and the Roadmap do in `ceit` and Dengejin in
+`qurany-piroz`.
