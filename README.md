@@ -20,6 +20,8 @@ scientists.html «زانا سەرکەوتووەکان», successful scientists i
 sardam/        Sardam Exam Studio, the exam-paper editor for Sardam Institute lecturers (served at /sardam;
                ?lang=ckb|ar|en picks the language). Built in the SardamExamStudio repository with
                `npm run build:alandkawaali`, which writes this folder: do not edit it here
+tv/            Pexşyar for the browser of a Samsung, LG or other television (served at /tv). Made by
+               `python3 tool/tv.py` in the app's own repository: do not edit it here
 theme.js       the Dark/Light button in the header, shared by every page
 more.js        the smooth More/Less animation on the home pages
 styles.css     all styles: one column on phones and tablets, two columns from 960px wide;

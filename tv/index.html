@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <base href="/tv/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پەخشیار بۆ تەلەڤیزیۆن</title>
+  <meta name="description" content="پەخشی ڕاستەوخۆی تەلەڤیزیۆن و ڕادیۆکانی هەرێمی کوردستان، لە وێبگەڕی تەلەڤیزیۆنەکەتدا.">
+  <meta name="theme-color" content="#14204A">
+  <link rel="icon" href="/images/pexshyar.png">
+  <link rel="apple-touch-icon" href="/images/pexshyar.png">
+  <link rel="stylesheet" href="style.css?v=fd853850f8">
+</head>
+<body>
+  <div id="app">
+    <div id="stage">
+      <button id="name" class="f" type="button"><b>پەخشیار</b><i>وەشانی ١.١.٠</i></button>
+      <div id="frame"><div id="face">
+        <video id="video" playsinline webkit-playsinline></video>
+        <div id="cover">
+          <div id="mark"></div>
+          <p id="words"></p>
+          <a id="apk" class="f" href="/pexshyar.apk">دابەزاندنی ئەپەکە</a>
+        </div>
+        <div id="over">
+          <div id="over-name"></div>
+          <div id="over-phase" class="phase"></div>
+          <div id="over-keys">▲▼ <span>کەناڵێکی تر</span></div>
+          <div id="over-buttons" dir="ltr">
+            <button id="over-previous" type="button" aria-label="پێشوو"></button>
+            <button id="over-next" type="button" aria-label="دواتر"></button>
+            <button id="over-smaller" type="button" aria-label="بچووککردنەوە"></button>
+          </div>
+        </div>
+      </div></div>
+      <div id="now"><span id="now-name"></span><span id="now-phase" class="phase"></span></div>
+      <div id="buttons" dir="ltr">
+        <button id="whole" class="f round" type="button" aria-label="شاشەی تەواو"></button>
+        <span>
+          <button id="previous" class="f round" type="button" aria-label="پێشوو"></button>
+          <button id="toggle" class="f round" type="button"></button>
+          <button id="next" class="f round" type="button" aria-label="دواتر"></button>
+        </span>
+        <button id="favour" class="f round" type="button"></button>
+      </div>
+    </div>
+    <div id="shelf">
+      <div id="tabs">
+        <button class="f" type="button">تەلەڤیزیۆن</button>
+        <button class="f" type="button">ڕادیۆ</button>
+        <button class="f" type="button">دڵخواز</button>
+      </div>
+      <div id="list"></div>
+    </div>
+  </div>
+  <div id="sheet" role="dialog" aria-label="لەبارەی پەخشیار">
+    <div>
+      <h1>پەخشیار</h1>
+      <p class="faint">وەشانی ١.١.٠</p>
+      <p>لەلایەن ئەلەند کاوە عەلی گەشەی پێ دراوە</p>
+      <p class="gold" dir="ltr">alandkawaali@gmail.com</p>
+      <p>ئیلهامەکە لە م. شاڵاو غەفوور وەرگیراوە، سەرۆکی پەیمانگای ناحکومیی سەردەم بۆ زانستەکانی کۆمپیوتەر.</p>
+      <button id="close" type="button">داخستن</button>
+    </div>
+  </div>
+  <noscript>ئەم وێبگەڕە ناتوانێت پەخشیار بکاتەوە.</noscript>
+  <script src="vendor/hls-1.7.5.min.js"></script>
+  <script src="stations.js?v=fd853850f8"></script>
+  <script src="app.js?v=fd853850f8"></script>
+</body>
+</html>
